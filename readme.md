@@ -457,6 +457,7 @@ See [plaintextaccounting.org](https://plaintextaccounting.org) for a great overv
 - [sshuttle](https://github.com/sshuttle/sshuttle) - Transparent proxy server that works as a poor man's VPN.
 - [tldx](https://github.com/brandonyoungdev/tldx) - Bulk domain availability checker.
 - [vortix](https://github.com/Harry-kp/vortix) - Featureful VPN UI (WireGuard and OpenVPN.)
+- [lanbeam](https://github.com/Akul1a/lanbeam) - Send files, folders and clipboard across a LAN via QR code and peer-to-peer discovery.
 
 ### Theming and Customization
 
