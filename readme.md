@@ -568,6 +568,7 @@ See [plaintextaccounting.org](https://plaintextaccounting.org) for a great overv
 
 - [shallow-backup](https://github.com/alichtman/shallow-backup) - Git integrated backup tool.
 - [Plakar](https://github.com/PlakarKorp/plakar) - An encrypted, deduplicated, verifiable, and scalable backup engine with no vendor lock-in.
+- [dotwatch](https://github.com/Akul1a/dotwatch) - Snapshot dotfiles on every save and roll back changes with a single command.
 
 ## Command Line Learning
 
